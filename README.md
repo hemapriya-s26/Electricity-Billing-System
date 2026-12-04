@@ -85,22 +85,19 @@ For 150 units consumed:
 The following screenshots demonstrate the application's interface and functionality.
 
 ### 1. Home Page
-Displays the main menu with the available options.
+![Home Page](electricity-screenshots/home-page.jpeg)
 
 ### 2. Add Customer
-Allows users to enter and save customer information.
+![Add Customer](electricity-screenshots/customer-added.jpeg)
 
-### 3. Customer Added Successfully
-Displays a confirmation message after saving customer details.
+### 3. Customer Details
+![Customer Details](electricity-screenshots/customer-details.jpeg)
 
 ### 4. Generate Bill
-Allows users to search for a customer and enter electricity units consumed.
+![Generate Bill](electricity-screenshots/generate-bill.jpeg)
 
-### 5. Bill Calculation
-Displays the calculated electricity bill amount.
-
-### 6. View Bill
-Displays previously generated bill details using Customer ID.
+### 5. View Bill
+![View Bill](electricity-screenshots/view-bill.jpeg)
 
 ---
 
